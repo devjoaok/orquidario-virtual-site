@@ -11,28 +11,9 @@
 <body>
 <main class="card">
   <img class="logo" src="/assets/logo.png" alt="Orquidário Virtual — Gestão de Coleções" width="408" height="272">
-
-  <div id="etiqueta" hidden>
-    <h1>Você escaneou uma etiqueta</h1>
-    <p class="lead">O Orquidário Virtual foi encerrado e o QR code não abre mais a planta.</p>
-    <p class="codigo-box">Procure na sua planilha ou catálogo pelo código<br><span id="codigo" class="codigo"></span></p>
-  </div>
-
-  <div id="generico">
-    <h1>Esta página não existe mais</h1>
-    <p class="lead">O Orquidário Virtual foi encerrado em dezembro de 2026.</p>
-  </div>
-
+  <h1>Esta página não existe mais</h1>
+  <p class="lead">O Orquidário Virtual foi encerrado em dezembro de 2026.</p>
   <p><a class="botao" href="/">Saiba o que aconteceu com os seus dados</a></p>
 </main>
-<script>
-  // Links das etiquetas: /plantas/{id}/... -> mostra o código impresso (P000042)
-  var m = location.pathname.match(/^\/plantas\/(\d+)(\/|$)/);
-  if (m) {
-    document.getElementById('codigo').textContent = 'P' + m[1].padStart(6, '0');
-    document.getElementById('etiqueta').hidden = false;
-    document.getElementById('generico').hidden = true;
-  }
-</script>
 </body>
 </html>

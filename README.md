@@ -3,8 +3,7 @@
 Página estática servida pelo GitHub Pages no lugar da plataforma.
 
 - `index.html`: aviso de encerramento e o que aconteceu com os dados.
-- `404.html`: qualquer link antigo cai aqui. Links de etiqueta (`/plantas/{id}/...`, o destino do QR code)
-  mostram o código impresso na etiqueta (ex.: `P000042`).
+- `404.html`: qualquer link antigo cai aqui, com um link para a página principal.
 - `CNAME`: domínio personalizado do GitHub Pages.
 
 ## Publicação
